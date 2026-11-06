@@ -70,7 +70,7 @@ export default function Home() {
             ))}
           </div>
         </div>
-        <a href="mailto:genercastillon@gmail.com" target="blank" className="flex gap-2 items-center"><MdOutlineMailOutline/><span className="text-xs">Email Me</span></a>
+        <a href="mailto:genercastillon@gmail.com" title="Send an email" target="blank" className="flex gap-2 items-center"><MdOutlineMailOutline/><span className="text-xs">Send an email</span></a>
       </footer>
     </div>
   );
