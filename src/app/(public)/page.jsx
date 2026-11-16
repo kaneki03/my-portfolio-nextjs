@@ -21,6 +21,14 @@ export default function Home() {
 
   const experience = [
     {
+      year: "August 2026 - October 2026",
+      title:
+        "IT Support Specialist | AM Group Kitchen Equipment & Supplies, Inc.",
+      description:
+        "Developed in-house software solutions that streamlined company processes, making daily operations faster and more convenient. Handled IT support tickets for computer and equipment issues, and assisted users with setups such as screen sharing and other technical needs.",
+      tools: ["Laravel", "Postgre SQL", "Claude AI", "Laravel Herd", "Tailscale"],
+    },
+    {
       year: "June 2026 - August 2026",
       title: "Graphic Artist | Philippines Dong Yun Plate-Making Corporation",
       description:
