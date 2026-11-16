@@ -1,8 +1,22 @@
 @import "tailwindcss";
 
+@theme {
+  --color-dark-brown: #3f1f01;
+  --color-light-brown: #c59d6b;
+}
+
 @theme inline {
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-brand: var(--font-flick);
+}
+
+@utility no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
 }
 
 body {
