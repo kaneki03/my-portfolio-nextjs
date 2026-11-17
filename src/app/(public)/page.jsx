@@ -10,7 +10,7 @@ export default function Home() {
     {
       icon: <FaFacebookF />,
       title: "Facebook",
-      link: "https://www.facebook.com/generdcastillon",
+      link: "https://www.facebook.com/gnerart03/",
     },
     {
       icon: <FaGithub />,
