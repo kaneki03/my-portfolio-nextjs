@@ -1,17 +1,12 @@
 import Image from "next/image";
 
-import { FaFacebookF, FaGithub } from "react-icons/fa6";
+import { FaGithub } from "react-icons/fa6";
 import { MdOutlineMailOutline } from "react-icons/md";
 
 import GenerEdited from "@/app/assets/gener_edited.jpg";
 
 export default function Home() {
   const socialLinks = [
-    {
-      icon: <FaFacebookF />,
-      title: "Facebook",
-      link: "https://www.facebook.com/gnerart03/",
-    },
     {
       icon: <FaGithub />,
       title: "Github",
@@ -155,14 +150,7 @@ export default function Home() {
             ))}
           </div>
         </div>
-        <div className="flex-1">
-          <Image
-            src={GenerEdited}
-            alt="A photo of Gener Castillon"
-            className="h-full object-cover"
-            loading="lazy"
-          />
-        </div>
+        <div className="flex-1 bg-stone-950"/>
       </section>
       {/* Experiences */}
       <section className="bg-white p-16">
