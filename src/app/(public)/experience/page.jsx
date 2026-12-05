@@ -53,7 +53,7 @@ export default async function ExperiencePage() {
 
         <aside className="space-y-8">
           {profile.workPhoto && (
-            <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-stone-700/70">
+            <div className="relative aspect-4/3 overflow-hidden rounded-3xl border border-stone-700/70">
               <Image
                 src={profile.workPhoto}
                 fill
@@ -80,7 +80,7 @@ export default async function ExperiencePage() {
                     target="_blank"
                     rel="noreferrer"
                     aria-label={`View ${certificate.title} full size`}
-                    className="relative block aspect-[4/3] bg-stone-950"
+                    className="relative block aspect-4/3 bg-stone-950"
                   >
                     <Image
                       src={certificate.image}

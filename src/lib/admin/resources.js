@@ -65,7 +65,7 @@ export const resources = {
     orderBy: ["created_at", false],
     fields: [
       text("title", "Title", { required: true }),
-      select("type", "Type", ["Website", "Web app", "Game"]),
+      select("type", "Type", ["Website", "Web app", "Desktop App", "Mobile App", "Game"]),
       number("year", "Year"),
       select("status", "Status", ["Planning", "In progress", "Completed"]),
       area("problem", "Problem"),
