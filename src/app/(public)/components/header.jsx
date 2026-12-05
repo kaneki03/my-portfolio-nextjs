@@ -5,7 +5,6 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 
-import GenerLogoText from "@/app/assets/gener_logo_text.png";
 import GenerLogo from  "@/app/assets/gener_logo.png";
 import LinkButton from "@/app/components/link-button";
 import { routes } from "../constants";
