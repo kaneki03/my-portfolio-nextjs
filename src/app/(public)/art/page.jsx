@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Form from "next/form";
 
 import SampleImage from "@/app/assets/gener_logo.png";
 import { getArtworks } from "@/lib/public-data";
