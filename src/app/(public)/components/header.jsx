@@ -6,6 +6,7 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 
 import GenerLogoText from "@/app/assets/gener_logo_text.png";
+import GenerLogo from  "@/app/assets/gener_logo.png";
 import LinkButton from "@/app/components/link-button";
 import { routes } from "../constants";
 
@@ -62,7 +63,7 @@ function Header() {
       <div className="flex items-center justify-between gap-4 px-6 py-4 md:px-16">
         {/* Home */}
         <Link href={routes.HOME_PAGE}>
-          <Image src={GenerLogoText} alt="Gener Castillon, home" loading="eager" className="h-10 w-auto" />
+          <Image src={GenerLogo} alt="Gener Castillon, home" loading="eager" className="h-10 w-auto" />
         </Link>
 
         {/* Desktop navigation */}
