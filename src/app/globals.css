@@ -1,14 +1,13 @@
 @import "tailwindcss";
 
 @theme {
-  --color-dark-brown: #3f1f01;
-  --color-light-brown: #c59d6b;
+  --color-dark-red: #FF2B2B;
+  --color-light-red: #FFAAAA;
 }
 
 @theme inline {
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-  --font-brand: var(--font-flick);
+  --font-sans: var(--font-manrope);
+  --font-mono: var(--font-libre-caslon-text);
 }
 
 @utility no-scrollbar {
@@ -20,5 +19,5 @@
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-manrope);
 }

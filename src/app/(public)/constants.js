@@ -1,3 +1,6 @@
-export const TAB_ART = "art";
-export const TAB_SYSTEM = "system";
-export const TAB_ABOUT = "about";
+export const routes = {
+    HOME_PAGE: "/",
+    ART_PAGE: "/art",
+    DEVELOPMENT_PAGE: "/development",
+    EXPERIENCE_PAGE: "/experience"
+}

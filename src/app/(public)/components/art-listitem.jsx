@@ -1,10 +1,10 @@
 "use client";
 
-import Image from "next/image";
 import React, { useState } from "react";
 
 function ArtListItem({ data, ...props }) {
   const [hideFilters, setHideFilters] = useState(false);
+  const imageSrc = data.image_url || data.image;
 
   return (
     <div
@@ -13,16 +13,16 @@ function ArtListItem({ data, ...props }) {
       onMouseEnter={() => setHideFilters(true)}
       onMouseLeave={() => setHideFilters(false)}
     >
-      <Image
-        src={data.image}
-        alt={data.title}
+      <img
+        src={imageSrc}
+        alt={data.title || "Artwork"}
         loading="eager"
-        className={`${!hideFilters && "grayscale"}`}
+        className={`w-full h-auto object-cover ${!hideFilters ? "grayscale" : ""}`}
       />
       {!hideFilters && (
         <>
-          <div className="absolute inset-0 bg-light-brown mix-blend-multiply"/>
-          <div className="absolute inset-0 bg-stone-900/50 mix-blend-lighten"/>
+          <div className="absolute inset-0 bg-light-brown mix-blend-multiply" />
+          <div className="absolute inset-0 bg-stone-900/50 mix-blend-lighten" />
         </>
       )}
     </div>

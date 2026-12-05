@@ -1,22 +1,18 @@
-import { Geist, Geist_Mono } from "next/font/google";
+import { Manrope, Libre_Caslon_Text } from "next/font/google";
 import "../globals.css";
-import localFont from "next/font/local";
 import Header from "./components/header";
 import Footer from "./components/footer";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
+const manrope = Manrope({
+  variable: "--font-manrope",
+  subsets: ["latin"]
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-const myFont = localFont({
-  src: [{ path: "../fonts/flick.ttf", weight: "400" }],
-  variable: "--font-flick",
+const libreCaslonText = Libre_Caslon_Text({
+  variable: "--font-libre-caslon-text",
+  weight: ["400", "700"],
+  style: ["normal", "italic"],
+  subsets: ["latin"]
 });
 
 export const metadata = {
@@ -29,14 +25,13 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} ${myFont.variable} h-full antialiased`}
+      className={`${manrope.variable} ${libreCaslonText.variable} h-screen antialiased`}
     >
-      <body className=" bg-stone-50 font-sans">
-        <div className="bg-light-brown text-center p-2 text-dark-brown text-xs">Website is currently in development mode. Please bear with me. Thank you!</div>
+      <body className=" bg-stone-950">
         {/* Header */}
         <Header />
         {/* Main Content */}
-        <main>{children}</main>
+       <main className="px-6 md:px-16 py-16 space-y-32 min-h-screen">{children}</main>
         {/* Footer */}
         <Footer />
       </body>
